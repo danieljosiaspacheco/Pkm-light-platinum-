@@ -1,0 +1,44 @@
+CREDITS AND THANKS
+Fan patch, non-profit. Pokemon belongs to Nintendo, Game Freak and Creature Inc.
+
+1) PMD SpriteCollab  -  https://github.com/PMDCollab/SpriteCollab  (license CC BY-NC 4.0)
+   Sprite contributors for generations 1 to 6 (114 names). CHUNSOFT: original PMD graphics.
+  3Monika4, 3P1C, <ElGian>, Adrian, AllPatchedUp, anomalocaris, Anon
+  Anonymous, Ariakyu, Audino, Avery, Axcel, baronessfaron, bwappi, Caitemis
+  Chesyon, Chi, CHUNSOFT, cyboy_bit, Darkrai, Deeshura, Dejais, Deleca7755
+  DeltaL, dmDash, EeveeandVulpix2000, El_Pangoro_Parse, electronvolt
+  Emboarger, Emmuffin, Estelarists, FissionCube, FlowerSnek, Fresco
+  FrivolousAqua, Gelius, Ginnie, Grimlin, GustavoMusinTG, G〜, Hanbei, Hemlock
+  Ichor, Inv3rse, JFain, Jhony-Rex, Johanne2, JuanmaSG, JustAGunk, Katach314
+  KCN015, Keldaan, Kevin, Kevin0itachi, Leif, LightBlueBlaze, Limomon
+  lokatts, Lovi, Luna-Alex, Maruvert, Michael12, mixy:3, Mond, Moo, Morei
+  mosscoated, Mr_L, Neat_Neato, NeonCityRain, NeroIntruder, NikolaP, Noivern
+  NOLASMOR, Noo, Okami, Pencil, pi3.14, Pink_no_tori, Pokejavi., PoliteHoppip
+  powercristal, Prismatic, programmedsleepstate, RaoKurai, Reimu\_needs\_$$$
+  Reppamon, rhys, Riodise, Sceptile, Scizivire, SethY, Shitpost_Sunkern
+  ShyStarryRain, SilverDeoxys563, Skycloud383, Smalusion, Smingle, Some_Shinx
+  Sonikku_A, Soulja, SpectrumStars, Spikey-Valentine, stressparticles
+  Tacocoa, Tainted#3886, TawnySoup, teddg, Top_Kec, Uni, XModxGodX
+  YoukaiMinori, ZoroarkDX, ◥θ┴θ◤
+  ...and 3 contributors listed there without a public name.
+
+2) pokeemerald-expansion (RH Hideout)  -  https://github.com/rh-hideout/pokeemerald-expansion
+
+   Mega Evolution overworld sprites:
+   princess-phoenix, larryturbo, kidkatt
+
+   Project contributors (77 names, CREDITS.md):
+  agsmgmaster64, AgustinGDLV, Alex, amiosi, Avara, bassforte123, Bassoonian
+  Bivurnum, Black-Fragrant, blusunrize, Cafe, cawtds, ChrispyChris27
+  DizzyEggg, Doesnty, Eduardo Quezada, Emilia Daelman, Emma, Enrico Drago
+  Eva, ExpoSeed, FosterProgramming, Frank DeBlasio, Gamer2020, gammel2013
+  Gastly92, ghostyboyy97, ghoulslash, grintoul, hedara90, iriv24, Jaizu, Josh
+  Josh Hufford, jtebbe, Kasenn, khbsd, kittenchilly, KnightGallade, leo60228
+  Liam, Linathan, LogicalLlama, lordraindance2, luckytyphlosion, luuma
+  MandL27, Marky, Martin Griffin, Miriam, Montblanc, mrdollsteak
+  mudskipper13, mv, Pablo Pena, PacFire, Pawkkie, PCG, Phantonomy
+  Philipp AUER, poetahto, psf, Pyredrid, RavePossum, Ruby, SabataLunar
+  shachar700, Skeli, SonikkuA-DatH, Squeetz, surskitty, tertu, TheXaman
+  tustin2121, wiz1989, Zatsu, ZnogyroP
+
+Thank you all!
