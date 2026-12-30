@@ -1,0 +1,204 @@
+HOW TO EVOLVE AND MEGA EVOLVE - Pokemon Light Platinum
+
+GENERATION 4
+  Eevee        -> Leafeon      level 22 holding a Poke Ball
+  Eevee        -> Glaceon      level 22 holding a Parlyz Heal
+  Kirlia (M)   -> Gallade      level 22
+  Snorunt (F)  -> Froslass     level 22
+  Magneton     -> Magnezone    level 36
+  Lickitung    -> Lickilicky   level 36
+  Rhydon       -> Rhyperior    level 36
+  Tangela      -> Tangrowth    level 36
+  Electabuzz   -> Electivire   level 36
+  Magmar       -> Magmortar    level 36
+  Togetic      -> Togekiss     level 36
+  Aipom        -> Ambipom      level 36
+  Yanma        -> Yanmega      level 36
+  Murkrow      -> Honchkrow    level 36
+  Misdreavus   -> Mismagius    level 36
+  Gligar       -> Gliscor      level 36
+  Sneasel      -> Weavile      level 36
+  Piloswine    -> Mamoswine    level 36
+  Porygon2     -> Porygon-Z    level 36
+  Nosepass     -> Probopass    level 36
+  Roselia      -> Roserade     level 36
+  Dusclops     -> Dusknoir     level 36
+  Turtwig      -> Grotle       level 18
+  Grotle       -> Torterra     level 32
+  Chimchar     -> Monferno     level 14
+  Monferno     -> Infernape    level 36
+  Piplup       -> Prinplup     level 16
+  Prinplup     -> Empoleon     level 36
+  Starly       -> Staravia     level 14
+  Staravia     -> Staraptor    level 34
+  Bidoof       -> Bibarel      level 15
+  Kricketot    -> Kricketune   level 10
+  Shinx        -> Luxio        level 15
+  Luxio        -> Luxray       level 30
+  Budew        -> Roselia      level 22
+  Cranidos     -> Rampardos    level 30
+  Shieldon     -> Bastiodon    level 30
+  Burmy (F)    -> Wormadam     level 20
+  Burmy (M)    -> Mothim       level 20
+  Combee       -> Vespiquen    level 21
+  Buizel       -> Floatzel     level 26
+  Cherubi      -> Cherrim      level 25
+  Shellos      -> Gastrodon    level 30
+  Drifloon     -> Drifblim     level 28
+  Buneary      -> Lopunny      level 22
+  Glameow      -> Purugly      level 36
+  Chingling    -> Chimecho     level 22
+  Stunky       -> Skuntank     level 34
+  Bronzor      -> Bronzong     level 33
+  Bonsly       -> Sudowoodo    level 36
+  Mime Jr.     -> Mr. Mime     level 36
+  Happiny      -> Chansey      level 36
+  Gible        -> Gabite       level 24
+  Gabite       -> Garchomp     level 36
+  Munchlax     -> Snorlax      level 22
+  Riolu        -> Lucario      level 22
+  Hippopotas   -> Hippowdon    level 34
+  Skorupi      -> Drapion      level 36
+  Croagunk     -> Toxicroak    level 36
+  Finneon      -> Lumineon     level 31
+  Mantyke      -> Mantine      level 36
+  Snover       -> Abomasnow    level 36
+
+GENERATION 5
+  Snivy        -> Servine      level 17
+  Servine      -> Serperior    level 36
+  Tepig        -> Pignite      level 17
+  Pignite      -> Emboar       level 36
+  Oshawott     -> Dewott       level 17
+  Dewott       -> Samurott     level 36
+  Patrat       -> Watchog      level 20
+  Lillipup     -> Herdier      level 16
+  Herdier      -> Stoutland    level 32
+  Purrloin     -> Liepard      level 20
+  Pansage      -> Simisage     level 36
+  Pansear      -> Simisear     level 36
+  Panpour      -> Simipour     level 36
+  Munna        -> Musharna     level 36
+  Pidove       -> Tranquill    level 21
+  Tranquill    -> Unfezant     level 32
+  Blitzle      -> Zebstrika    level 27
+  Roggenrola   -> Boldore      level 25
+  Boldore      -> Gigalith     level 36
+  Woobat       -> Swoobat      level 22
+  Drilbur      -> Excadrill    level 31
+  Timburr      -> Gurdurr      level 25
+  Gurdurr      -> Conkeldurr   level 36
+  Tympole      -> Palpitoad    level 25
+  Palpitoad    -> Seismitoad   level 36
+  Sewaddle     -> Swadloon     level 20
+  Swadloon     -> Leavanny     level 22
+  Venipede     -> Whirlipede   level 22
+  Whirlipede   -> Scolipede    level 30
+  Cottonee     -> Whimsicott   level 36
+  Petilil      -> Lilligant    level 36
+  Sandile      -> Krokorok     level 29
+  Krokorok     -> Krookodile   level 36
+  Darumaka     -> Darmanitan   level 35
+  Dwebble      -> Crustle      level 34
+  Scraggy      -> Scrafty      level 36
+  Yamask       -> Cofagrigus   level 34
+  Tirtouga     -> Carracosta   level 36
+  Archen       -> Archeops     level 36
+  Trubbish     -> Garbodor     level 36
+  Zorua        -> Zoroark      level 30
+  Minccino     -> Cinccino     level 36
+  Gothita      -> Gothorita    level 32
+  Gothorita    -> Gothitelle   level 36
+  Solosis      -> Duosion      level 32
+  Duosion      -> Reuniclus    level 36
+  Ducklett     -> Swanna       level 35
+  Vanillite    -> Vanillish    level 35
+  Vanillish    -> Vanilluxe    level 36
+  Deerling     -> Sawsbuck     level 34
+  Karrablast   -> Escavalier   level 36
+  Foongus      -> Amoonguss    level 36
+  Frillish     -> Jellicent    level 36
+  Joltik       -> Galvantula   level 36
+  Ferroseed    -> Ferrothorn   level 36
+  Klink        -> Klang        level 36
+  Klang        -> Klinklang    level 36
+  Tynamo       -> Eelektrik    level 36
+  Eelektrik    -> Eelektross   level 36
+  Elgyem       -> Beheeyem     level 36
+  Litwick      -> Lampent      level 36
+  Lampent      -> Chandelure   level 36
+  Axew         -> Fraxure      level 36
+  Fraxure      -> Haxorus      level 36
+  Cubchoo      -> Beartic      level 36
+  Shelmet      -> Accelgor     level 36
+  Mienfoo      -> Mienshao     level 36
+  Golett       -> Golurk       level 36
+  Pawniard     -> Bisharp      level 36
+  Rufflet      -> Braviary     level 36
+  Vullaby      -> Mandibuzz    level 36
+  Deino        -> Zweilous     level 36
+  Zweilous     -> Hydreigon    level 36
+  Larvesta     -> Volcarona    level 36
+
+GENERATION 6
+  Eevee        -> Sylveon      level 22 holding an Ultra Ball
+  Chespin      -> Quilladin    level 16
+  Quilladin    -> Chesnaught   level 36
+  Fennekin     -> Braixen      level 16
+  Braixen      -> Delphox      level 36
+  Froakie      -> Frogadier    level 16
+  Frogadier    -> Greninja     level 36
+  Bunnelby     -> Diggersby    level 20
+  Fletchling   -> Fletchinder  level 17
+  Scatterbug   -> Spewpa       level 9
+  Spewpa       -> Vivillon     level 12
+  Litleo       -> Pyroar       level 35
+  Floette      -> Florges      level 36
+  Skiddo       -> Gogoat       level 32
+  Pancham      -> Pangoro      level 32
+  Espurr       -> Meowstic     level 25
+  Honedge      -> Doublade     level 35
+  Doublade     -> Aegislash    level 36
+  Spritzee     -> Aromatisse   level 36
+  Swirlix      -> Slurpuff     level 36
+  Inkay        -> Malamar      level 30
+  Binacle      -> Barbaracle   level 36
+  Skrelp       -> Dragalge     level 36
+  Clauncher    -> Clawitzer    level 36
+  Helioptile   -> Heliolisk    level 36
+  Tyrunt       -> Tyrantrum    level 36
+  Amaura       -> Aurorus      level 36
+  Goomy        -> Sliggoo      level 36
+  Sliggoo      -> Goodra       level 36
+  Phantump     -> Trevenant    level 36
+  Pumpkaboo    -> Gourgeist    level 36
+  Bergmite     -> Avalugg      level 36
+  Noibat       -> Noivern      level 36
+  Flabebe      -> Floette      level 19
+  Fletchinder  -> Talonflame   level 35
+
+OTHER NEW EVOLUTIONS
+  Kirlia (F)   -> Gardevoir    level 22
+  Snorunt (M)  -> Glalie       level 22
+  Eevee        -> Espeon       level 22 holding a Potion
+  Eevee        -> Umbreon      level 22 holding a Repel
+  Slowpoke     -> Slowbro      level 37
+  Slowpoke     -> Slowking     level 37 holding a King's Rock
+
+MEGA EVOLUTION (in the arena, no stone needed)
+  L + A together   Mega (X for Charizard and Mewtwo)
+  R + B together   Mega Y (Charizard and Mewtwo only)
+
+HAS A MEGA
+  Venusaur, Charizard (X and Y), Blastoise, Beedrill, Pidgeot, Alakazam
+  Slowbro, Gengar, Kangaskhan, Pinsir, Gyarados, Aerodactyl
+  Mewtwo (X and Y), Ampharos, Steelix, Scizor, Heracross, Houndoom
+  Tyranitar, Sceptile, Blaziken, Swampert, Gardevoir, Sableye, Mawile
+  Aggron, Medicham, Manectric, Sharpedo, Camerupt, Altaria, Banette
+  Absol, Glalie, Salamence, Metagross, Latias, Latios
+  Lopunny, Garchomp, Lucario, Abomasnow, Gallade, Audino, Diancie
+
+PRIMAL AND SPECIAL FORMS (L + A)
+  Kyogre     -> Primal Kyogre
+  Groudon    -> Primal Groudon
+  Rayquaza   -> Mega Rayquaza
